@@ -1,4 +1,4 @@
-# Aravinda V.
+# Aravinda V
 
 I’m a Computer Science undergraduate at the University of South Florida. My research interests include mathematical reasoning and verifier robustness, adversarial evaluation of learned representations, and generalization across environments. My current projects examine cross-airport transfer, room-impulse-response simulation, spatial audio interaction, and decision-support systems.
 
